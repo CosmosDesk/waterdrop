@@ -9,7 +9,7 @@ Water Drop brings your phone and Mac together through a local connection. Send f
 [![Download the Android beta](https://img.shields.io/badge/Download-Android%20Beta-b7264f?style=for-the-badge&logo=android)](https://github.com/amansharma526/waterdrop/releases/latest/download/waterdrop.apk)
 [See the latest release](https://github.com/amansharma526/waterdrop/releases/latest)
 
-<img src="screenshots/mac-dashboard.png" alt="Water Drop dashboard in Safari on a Mac, with phone controls, drag-and-drop transfers, and clipboard sync" width="100%">
+<img src="mac-dashboard.png" alt="Water Drop dashboard in Safari on a Mac, with phone controls, drag-and-drop transfers, and clipboard sync" width="100%">
 
 **Made for Android + Mac.** The Android app hosts the connection; on your Mac, open the local dashboard in a browser—there is no separate Mac app to install. Water Drop can also connect with other desktop browsers.
 
@@ -30,12 +30,12 @@ Calls, messages, notifications, photos, camera, and screen features depend on An
 
 |  |  |
 | --- | --- |
-| <img src="screenshots/mac-camera.png" alt="Water Drop phone camera streaming in Safari on Mac" width="100%"> | <img src="screenshots/mac-screencast.png" alt="Water Drop screen cast mirrored in Safari on Mac" width="100%"> |
+| <img src="mac-camera.png" alt="Water Drop phone camera streaming in Safari on Mac" width="100%"> | <img src="mac-screencast.png" alt="Water Drop screen cast mirrored in Safari on Mac" width="100%"> |
 | Live Wireless Webcam: Stream your phone camera to Mac with 1x/2x/5x zoom &amp; flash | Live Screen Cast: Mirror your Android screen directly in Safari |
 
 |  |  |  |
 | --- | --- | --- |
-| <img src="screenshots/android-connect.png" alt="Water Drop Android pairing screen with QR code and local Wi-Fi address" width="100%"> | <img src="screenshots/android-connected.png" alt="Water Drop Android connected-device controls" width="100%"> | <img src="screenshots/cosmos-theme.png" alt="Water Drop Cosmos Red Black AMOLED signature theme" width="100%"> |
+| <img src="android-connect.png" alt="Water Drop Android pairing screen with QR code and local Wi-Fi address" width="100%"> | <img src="android-connected.png" alt="Water Drop Android connected-device controls" width="100%"> | <img src="cosmos-theme.png" alt="Water Drop Cosmos Red Black AMOLED signature theme" width="100%"> |
 | Instant QR &amp; local Wi-Fi pairing | Connected to Mac quick controls | Cosmos Red Black AMOLED Signature Theme |
 
 ## Get connected
