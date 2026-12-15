@@ -24,4 +24,4 @@ A fast, clean cross-device desk companion built under **COSMOS DESK** to bridge 
 
 ## Community & Bug Reports
 - **Telegram:** [t.me/cosmosdesk](https://t.me/cosmosdesk)
-- **Instagram:** `@cosmosdesk`
+- **Instagram:** https://www.instagram.com/cosmosdesk
