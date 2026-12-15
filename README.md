@@ -1,70 +1,47 @@
-# Water Drop
+# Water Drop for Mac + Android
 
-**A private, local-network companion for Android and desktop.**
-Share files, sync clipboard content, cast your screen, and connect your phone to a browser—without uploading data to a cloud server.
+## Your Android phone, connected to your Mac.
 
-**Status:** Beta · **Platform:** Android · **Web access:** Local port `8787`
+Water Drop brings your phone and Mac together through a local connection. Send files and folders, keep your clipboard close, view phone notifications, and use your phone's camera and screen from your Mac's browser.
 
-[![Download Water Drop Beta](https://img.shields.io/badge/Download-Water%20Drop%20Beta-b7264f?style=for-the-badge&logo=android)](https://github.com/amansharma526/waterdrop/releases/latest)
+[![Download the Android beta](https://img.shields.io/badge/Download-Android%20Beta-b7264f?style=for-the-badge&logo=android)](https://github.com/amansharma526/waterdrop/releases/latest/download/waterdrop.apk)
+[See the latest release](https://github.com/amansharma526/waterdrop/releases/latest)
 
-> **Beta notice:** Water Drop is under active development. Feature behavior and browser/device compatibility may vary.
+**Made for Android + Mac.** The Android app hosts the connection; on your Mac, open the local dashboard in a browser—there is no separate Mac app to install. Water Drop can also connect with other desktop browsers.
 
----
+> **Beta:** Water Drop is evolving. Features, permissions, and browser behavior may vary by Android device and browser.
 
-## Download
+## Your phone's essentials, on your Mac
 
-1. Open the [latest release](https://github.com/amansharma526/waterdrop/releases/latest).
-2. Download `waterdrop.apk`.
-3. Enable installation from trusted unknown sources if Android asks.
-4. Open Water Drop and follow the on-device setup.
+- **Move files and folders:** Send items over your local connection and review transfer history.
+- **Keep your clipboard in sync:** Share text between devices and revisit clipboard history.
+- **See calls, contacts, and messages:** Browse contact names and photos, and access call and SMS features when enabled on Android.
+- **Catch phone notifications:** View notification alerts from supported apps in the desktop dashboard.
+- **Use your phone as a camera:** Turn the phone camera into a wireless webcam.
+- **Put your phone screen on your Mac:** Start a screen cast and view it in the browser.
+- **Connect without fuss:** Pair by QR code, reconnect automatically, and use the phone's hotspot option when shared Wi-Fi is not available.
+- **Make it yours:** A clean, iOS-inspired interface with light and dark themes.
 
-The repository also provides `web-info.txt` for the current beta setup.
+Calls, messages, notifications, photos, camera, and screen features depend on Android permissions, device support, and browser capabilities. The app explains the permissions it needs; enable only the features you want to use.
 
-## Why Water Drop
+## Get connected
 
-| Feature | What it does |
-| --- | --- |
-| File and folder sharing | Transfer content between connected Android and desktop devices over the local network |
-| Clipboard sync | Send text to the paired browser and keep recent clipboard history |
-| Webcam and screen cast | Use the phone as a wireless webcam or enlarge and cast its screen |
-| Calls and messages | Browse contacts and interact with call, message, and notification data |
-| Notification sync | View Android notifications and their app icons in the dashboard |
-| Cosmos UI | Switch between high-contrast Cosmos Black/White and AMOLED themes |
+1. Download and install the [Water Drop Android beta](https://github.com/amansharma526/waterdrop/releases/latest/download/waterdrop.apk).
+2. Connect your Mac and phone to the same Wi-Fi, or enable the phone hotspot.
+3. Open Water Drop on Android, then use its QR code or local address to open the dashboard in your Mac browser.
+4. Approve the Android permissions for the features you want to use.
 
-## Local-first connection
+If shared Wi-Fi is unavailable, try the phone's hotspot or **Auto hotspot** option. Keep Water Drop open on the phone while using the connection.
 
-Water Drop is designed to work across devices on the same network:
+## Local connection and privacy
 
-1. Enable your phone hotspot or connect the phone and computer to the same Wi-Fi.
-2. Open Water Drop and scan the QR code.
-3. Open the displayed local address on port `8787`.
-4. Keep both devices on the network while using the app.
+The phone-to-browser connection is designed for your local Wi-Fi or phone hotspot; it is not a cloud file-sync service. Use a network you trust, and remember that granting permissions can make personal phone data visible in the paired browser.
 
-## Privacy
+## Project details
 
-Water Drop uses local network communication. It is not presented as a cloud file-sync service.
+- **Current release:** [Water Drop Beta](https://github.com/amansharma526/waterdrop/releases/latest)
+- **Platform:** Android app + desktop browser (including Mac)
+- **Distribution:** Proprietary beta; this repository contains releases and documentation, not source code
+- **Community:** [Telegram](https://t.me/cosmosdesk) · [Instagram](https://www.instagram.com/cosmosdesk)
 
-Before granting Android permissions, review the app's purpose and device-specific permission prompts. Features such as notifications, calls, messages, screen casting, and webcam access require the appropriate Android permissions.
-
-## Known limitations
-
-This beta may encounter:
-
-- Android permission differences across device manufacturers
-- Notification or background-process restrictions
-- Browser and WebRTC compatibility issues
-- Local-network discovery problems caused by hotspot, VPN, firewall, or router settings
-- Device-specific call, message, webcam, or screen-casting behavior
-
-## Closed source
-
-Water Drop is proprietary software. This repository provides public beta releases and documentation; source code is not included and remains private.
-
-Do not redistribute modified APKs or claim proprietary code or branding as your own.
-
-## Feedback
-
-Found a bug or have a feature request? Join the community:
-
-- **Telegram:** [t.me/cosmosdesk](https://t.me/cosmosdesk)
-- **Instagram:** [@cosmosdesk](https://www.instagram.com/cosmosdesk)
+Water Drop is not affiliated with Apple. “Mac” and “Android” describe supported platforms.
