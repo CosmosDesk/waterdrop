@@ -1,5 +1,7 @@
 # Water Drop for Mac + Android
 
+**Designed by CosmosDesk**
+
 ## Your Android phone, connected to your Mac.
 
 Water Drop brings your phone and Mac together through a local connection. Send files and folders, keep your clipboard close, view phone notifications, and use your phone's camera and screen from your Mac's browser.
