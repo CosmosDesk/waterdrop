@@ -6,8 +6,8 @@ Water Drop brings your phone and Mac together through a local connection. Send f
 
 **No Mac app installation required. Everything runs 100% locally over Wi-Fi or your phone's hotspot, with zero cloud servers.**
 
-[![Download the Android beta](https://img.shields.io/badge/Download-Android%20Beta-b7264f?style=for-the-badge&logo=android)](https://github.com/amansharma526/waterdrop/releases/latest/download/waterdrop.apk)
-[See the latest release](https://github.com/amansharma526/waterdrop/releases/latest)
+[![Download the Android beta](https://img.shields.io/badge/Download-Android%20Beta-b7264f?style=for-the-badge&logo=android)](https://github.com/CosmosDesk/waterdrop/releases/latest/download/waterdrop.apk)
+[See the latest release](https://github.com/CosmosDesk/waterdrop/releases/latest)
 
 <img src="mac-dashboard.png" alt="Water Drop dashboard in Safari on a Mac, with phone controls, drag-and-drop transfers, and clipboard sync" width="100%">
 
@@ -40,7 +40,7 @@ Calls, messages, notifications, photos, camera, and screen features depend on An
 
 ## Get connected
 
-1. Download and install the [Water Drop Android beta](https://github.com/amansharma526/waterdrop/releases/latest/download/waterdrop.apk).
+1. Download and install the [Water Drop Android beta](https://github.com/CosmosDesk/waterdrop/releases/latest/download/waterdrop.apk).
 2. Connect your Mac and phone to the same Wi-Fi, or enable the phone hotspot.
 3. Open Water Drop on Android, then use its QR code or local address to open the dashboard in your Mac browser.
 4. Approve the Android permissions for the features you want to use.
@@ -56,7 +56,7 @@ Water Drop connects your phone and Mac directly over your local Wi-Fi or phone h
 
 ## Project details
 
-- **Current release:** [Water Drop Beta](https://github.com/amansharma526/waterdrop/releases/latest)
+- **Current release:** [Water Drop Beta](https://github.com/CosmosDesk/waterdrop/releases/latest)
 - **Platform:** Android app + desktop browser (including Mac)
 - **Distribution:** Proprietary beta; this repository contains releases and documentation, not source code
 - **Community:** [Telegram](https://t.me/cosmosdesk) · [Instagram](https://www.instagram.com/cosmosdesk)
