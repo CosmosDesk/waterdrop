@@ -1,70 +1,27 @@
-# Water Drop
+# waterdrop
+Water Drop by COSMOS DESK — cross-device file/folder transfer, clipboard sync, webcam, screen cast, calls, messages &amp; notifications.
 
-**A private, local-network companion for Android and desktop.**
-Share files, sync clipboard content, cast your screen, and connect your phone to a browser—without uploading data to a cloud server.
+# Water Drop (Beta) — COSMOS DESK
 
-**Status:** Beta · **Platform:** Android · **Web access:** Local port `8787`
+> **Beta Version Notice:** Water Drop is currently in **Beta**. Because it is a Beta build, you may encounter bugs, UI quirks, or connection edge cases across different devices, OS versions, and browsers. Bug reports and feedback are always appreciated!
 
-[![Download Water Drop Beta](https://img.shields.io/badge/Download-Water%20Drop%20Beta-b7264f?style=for-the-badge&logo=android)](https://github.com/amansharma526/waterdrop/releases/latest)
+A fast, clean cross-device desk companion built under **COSMOS DESK** to bridge your Android phone and desktop/browser over your local network (`port 8787`).
 
-> **Beta notice:** Water Drop is under active development. Feature behavior and browser/device compatibility may vary.
+## Key Features (Beta)
+- **File & Folder Sharing:** Direct local network transfers without cloud delays.
+- **Clipboard Sync & History:** Share clipboard text across devices and access recent clipboard history.
+- **Webcam & Screen Cast:** Use your phone as a wireless webcam or cast your screen with landscape enlargement support.
+- **Calls, Messages & Notifications:** Share contacts, handle calls, view/send messages, and sync app notifications with app icons.
+- **Signature UI (`Cosmos Black / White`):** High-contrast solid controls, `#b7264f` accent styling, and Light / AMOLED theme switching.
 
----
+## Quick Setup Flow
+1. Turn on **Hotspot** (or connect both devices to the same local Wi-Fi).
+2. Open **Water Drop (Beta)** on Android and scan the QR code.
+3. Access the local web dashboard on **`port 8787`** directly in your browser.
 
-## Download
+## Known Bugs & Limitations (Beta)
+- This is a **Beta** release, so features like background permissions, notifications, webcam/screen cast, calls/messages, or browser behavior may experience bugs or device-specific issues.
 
-1. Open the [latest release](https://github.com/amansharma526/waterdrop/releases/latest).
-2. Download `waterdrop.apk`.
-3. Enable installation from trusted unknown sources if Android asks.
-4. Open Water Drop and follow the on-device setup.
-
-The repository also provides `web-info.txt` for the current beta setup.
-
-## Why Water Drop
-
-| Feature | What it does |
-| --- | --- |
-| File and folder sharing | Transfer content between connected Android and desktop devices over the local network |
-| Clipboard sync | Send text to the paired browser and keep recent clipboard history |
-| Webcam and screen cast | Use the phone as a wireless webcam or enlarge and cast its screen |
-| Calls and messages | Browse contacts and interact with call, message, and notification data |
-| Notification sync | View Android notifications and their app icons in the dashboard |
-| Cosmos UI | Switch between high-contrast Cosmos Black/White and AMOLED themes |
-
-## Local-first connection
-
-Water Drop is designed to work across devices on the same network:
-
-1. Enable your phone hotspot or connect the phone and computer to the same Wi-Fi.
-2. Open Water Drop and scan the QR code.
-3. Open the displayed local address on port `8787`.
-4. Keep both devices on the network while using the app.
-
-## Privacy
-
-Water Drop uses local network communication. It is not presented as a cloud file-sync service.
-
-Before granting Android permissions, review the app's purpose and device-specific permission prompts. Features such as notifications, calls, messages, screen casting, and webcam access require the appropriate Android permissions.
-
-## Known limitations
-
-This beta may encounter:
-
-- Android permission differences across device manufacturers
-- Notification or background-process restrictions
-- Browser and WebRTC compatibility issues
-- Local-network discovery problems caused by hotspot, VPN, firewall, or router settings
-- Device-specific call, message, webcam, or screen-casting behavior
-
-## Closed source
-
-Water Drop is proprietary software. This repository provides public beta releases and documentation; source code is not included and remains private.
-
-Do not redistribute modified APKs or claim proprietary code or branding as your own.
-
-## Feedback
-
-Found a bug or have a feature request? Join the community:
-
+## Community & Bug Reports
 - **Telegram:** [t.me/cosmosdesk](https://t.me/cosmosdesk)
-- **Instagram:** [@cosmosdesk](https://www.instagram.com/cosmosdesk)
+- **Instagram:** https://www.instagram.com/cosmosdesk
